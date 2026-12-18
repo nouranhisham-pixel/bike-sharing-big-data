@@ -112,14 +112,17 @@ Screenshots are in the [`screenshots`](screenshots) folder.
 
 1. Open [Google Colab](https://colab.research.google.com/), choose **File > Open notebook > GitHub**, paste the link of this repository and open `Bike_Sharing_Big_Data_Project.ipynb`.
 2. Click **Runtime > Run all** (internet is needed to install PySpark and download the data).
-3. Wait about 3 to 5 minutes. The notebook runs from top to bottom with no extra setup.
+3. Wait until the last cell finishes (a few minutes; the time depends on the machine). The notebook runs from top to bottom with no extra setup.
 4. Optional: to open the Spark UI, uncomment the ngrok cell near the end and paste a free ngrok token.
 
-It also runs locally with Python 3, Java 17 or newer and `pip install pyspark pandas requests jupyter`.
+It also runs locally with Python 3, Java 17 or newer and `pip install -r requirements.txt`.
+
+Tested with PySpark 4.0.5 (the notebook installs this version).
 
 ## Files
 
 - `Bike_Sharing_Big_Data_Project.ipynb`: the full project (with outputs).
+- `requirements.txt`: the Python packages needed to run the project locally.
 - `screenshots/`: Spark UI screenshots.
 
 Folders created when the notebook runs: `data/`, `bike_cleaned/`, `bike_model/`, `stream_input/`, `stream_output/`, `checkpoints/`.
